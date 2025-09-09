@@ -1,0 +1,123 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+/* Body */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  line-height: 1.6;
+
+  background: #f8f9fa;
+
+  color: #333;
+
+}
+
+/* Header */
+
+header {
+
+  background: #6200ea;
+
+  color: #fff;
+
+  text-align: center;
+
+  padding: 2rem 1rem;
+
+  border-bottom-left-radius: 50px;
+
+  border-bottom-right-radius: 50px;
+
+}
+
+/* Navigation */
+
+nav ul {
+
+  display: flex;
+
+  justify-content: center;
+
+  background: #333;
+
+  list-style: none;
+
+}
+
+nav ul li {
+
+  margin: 0 15px;
+
+}
+
+nav ul li a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  padding: 14px;
+
+  display: block;
+
+  transition: background 0.3s;
+
+}
+
+nav ul li a:hover {
+
+  background: #6200ea;
+
+  border-radius: 8px;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 2rem;
+
+  margin: 1rem auto;
+
+  max-width: 800px;
+
+  background: #fff;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 1rem;
+
+  margin-top: 20px;
+
+  background: #333;
+
+  color: #fff;
+
+  border-top-left-radius: 50px;
+
+  border-top-right-radius: 50px;
+
+}
